@@ -42,7 +42,15 @@ h2{font-family:"Bungee","Impact",sans-serif;font-weight:400;font-size:1.3rem;mar
 .btn.fnab::before,.btn.fnab::after{content:"\1F441\FE0F"}
 .btn.fnab:hover{box-shadow:2px 2px 0 #8b0000,inset 0 0 0 1px #2a2a2a}
 .btn.fnab:active{box-shadow:0 0 0 #8b0000,inset 0 0 0 1px #2a2a2a}
-.card + .card{margin-top:20px}
+.waffle{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.waffle .card{display:flex;flex-direction:column;margin:0}
+.waffle .card p{flex:1}
+.waffle .card .btn{align-self:flex-start}
+.btn.ai{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.3);border-color:#0b2a6f;background:linear-gradient(#2f6bff,#1948c9);box-shadow:4px 4px 0 #0b2a6f,inset 0 3px 0 rgba(255,255,255,.3);padding:16px 24px}
+.btn.ai::before{content:"\1F916"}
+.btn.ai::after{content:none}
+.btn.ai:hover{box-shadow:2px 2px 0 #0b2a6f,inset 0 3px 0 rgba(255,255,255,.3)}
+.btn.ai:active{box-shadow:0 0 0 #0b2a6f,inset 0 3px 0 rgba(255,255,255,.3)}
 .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #0f5132,inset 0 3px 0 rgba(255,255,255,.35)}
 .btn:active{transform:translate(4px,4px);box-shadow:0 0 0 #0f5132,inset 0 3px 0 rgba(255,255,255,.35)}
 .btn:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
@@ -58,6 +66,7 @@ footer{margin-top:56px;color:var(--muted);font-size:.9rem}
   <p class="tag">Bored? Pick a game, hit play, and fix it. BCG is a growing shelf of quick games for killing a dull afternoon.</p>
 
   <h2>Play now</h2>
+  <div class="waffle">
   <section class="card" aria-labelledby="sw">
     <h3 id="sw">Santa's Workshop</h3>
     <p>A horror game set in Santa's workshop. It opens on its own page and is best played with the lights low.</p>
@@ -68,6 +77,12 @@ footer{margin-top:56px;color:var(--muted);font-size:.9rem}
     <p>The sequel is here. Watch the doors, watch the cameras, and don't blink.</p>
     <a class="btn fnab" href="https://www.spawn.co/@bored_bloxxer/five-nights-at-bloxxers-pizzeria-2-2/play?c=dqyw5h" target="_blank" rel="noopener noreferrer">Five Night's at Bloxxers 2 - HORROR</a>
   </section>
+  <section class="card" aria-labelledby="akai">
+    <h3 id="akai">Akshay.AI</h3>
+    <p>Currently in pre-beta, so expect a few rough edges.</p>
+    <a class="btn ai" href="https://aapat33.github.io/Akshay.AI/" target="_blank" rel="noopener noreferrer">Akshay.AI [Pre-Beta]</a>
+  </section>
+  </div>
 
   <h2>Coming soon</h2>
   <section class="card soon">
